@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 265
-- **Date range:** Mar 7, 2026 → Nov 25, 2026
-- **Last updated:** 2026-11-26
+- **Videos summarized:** 268
+- **Date range:** Mar 7, 2026 → Nov 28, 2026
+- **Last updated:** 2026-11-28
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,69 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 163 |
-| `#energy-climate` | Energy & climate | 161 |
-| `#biotech-medicine` | Biotech & medicine | 149 |
-| `#policy-regulation` | Policy & regulation | 129 |
-| `#openai` | OpenAI | 114 |
-| `#science` | Science | 107 |
-| `#safety-alignment` | Safety & alignment | 103 |
-| `#cybersecurity` | Cybersecurity | 97 |
-| `#agents` | AI agents | 96 |
-| `#compute-infrastructure` | Compute infrastructure | 91 |
-| `#markets-finance` | Markets & finance | 80 |
-| `#open-models` | Open models | 78 |
-| `#chips` | Chips / semiconductors | 76 |
-| `#labor-economy` | Labor & economy | 75 |
-| `#society-culture` | Society & culture | 74 |
-| `#legal-courts` | Legal & courts | 73 |
-| `#google-deepmind` | Google / DeepMind | 58 |
+| `#anthropic` | Anthropic | 164 |
+| `#energy-climate` | Energy & climate | 163 |
+| `#biotech-medicine` | Biotech & medicine | 150 |
+| `#policy-regulation` | Policy & regulation | 132 |
+| `#openai` | OpenAI | 116 |
+| `#science` | Science | 110 |
+| `#safety-alignment` | Safety & alignment | 104 |
+| `#cybersecurity` | Cybersecurity | 98 |
+| `#agents` | AI agents | 97 |
+| `#compute-infrastructure` | Compute infrastructure | 94 |
+| `#markets-finance` | Markets & finance | 81 |
+| `#open-models` | Open models | 79 |
+| `#chips` | Chips / semiconductors | 78 |
+| `#labor-economy` | Labor & economy | 76 |
+| `#society-culture` | Society & culture | 75 |
+| `#legal-courts` | Legal & courts | 74 |
+| `#google-deepmind` | Google / DeepMind | 60 |
 | `#robotics` | Robotics | 46 |
-| `#export-controls` | Export controls | 39 |
-| `#meta` | Meta | 37 |
-| `#xai-musk` | xAI / Musk | 28 |
-| `#space` | Space | 9 |
+| `#export-controls` | Export controls | 40 |
+| `#meta` | Meta | 38 |
+| `#xai-musk` | xAI / Musk | 29 |
+| `#space` | Space | 10 |
 | `#essay` | Essays (non-news) | 8 |
 
-> Counts sum to more than 265 because most episodes carry several tags.
+> Counts sum to more than 268 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-11-28 — Why Belgium stopped Google’s nearly finished data center
+`#google-deepmind` `#compute-infrastructure` `#energy-climate` `#openai` `#science` `#policy-regulation` `#legal-courts` `#chips` `#labor-economy` · [watch](https://www.youtube.com/watch?v=J6u2916iWHY) · 23 min
+
+Belgium ordered Google to stop building a nearly finished data center whose amended permit was revoked after a dry summer.
+
+- **Google's Farciennes halt** — Belgium stopped construction of the nearly finished data center, as Tract offers to fund UK grid work and Jera courts five tech giants
+- **OpenAI's math manuscripts** — OpenAI posted nine manuscripts with Lean checks, including a nine-fourths floor for matrix multiplication
+- **Suing AI providers** — Australia passed a Digital Duty of Care law letting people sue AI providers, and Japan is drafting penalties
+- **Chip costs** — SemiAnalysis finds Amazon's Trainium3 matches Nvidia's GB300 on cost, while Google and Microsoft take TSMC 3nm slots
+- **AI and jobs** — SAP weighs at least 10,000 job cuts, and a Walmart cashier describes 10 to 15 faulty AI alerts a shift
+
+### 2026-11-27 — Here's what Google’s AI-written math paper means for internet security
+`#google-deepmind` `#science` `#cybersecurity` `#chips` `#export-controls` `#markets-finance` `#meta` `#agents` `#policy-regulation` `#compute-infrastructure` `#energy-climate` · [watch](https://www.youtube.com/watch?v=0pgwEkWdiZk) · 22 min
+
+Google posted an AI-written factoring proof anyone can check, as rumors spread that labs hold unpublished methods threatening RSA encryption.
+
+- **Gemini 4's factoring proof** — Google posted the agent-written, zero-error proof, and Scott Aaronson relayed unconfirmed rumors of methods threatening RSA
+- **Chip curbs** — Nvidia froze some advanced AI-chip orders in Malaysia, Singapore, Thailand and Indonesia, and Dutch lawmakers resisted a US bill targeting ASML
+- **AI credit** — Moody's cut Nvidia's outlook to stable, Citi and JPMorgan shopped AI loans, and Compass reportedly delayed a $380 million bond
+- **Platform control** — Meta declined the FCA's Muse sandbox test, and Google will route Workspace agents through its servers or CLI from February
+- **Data-center power** — Natural England urged Bristol to reject a 40 MW data center, and Microsoft will pay for its Wyoming wires
+
+### 2026-11-26 — SpaceX’s million AI satellites could ease the pressure on Earth
+`#space` `#xai-musk` `#compute-infrastructure` `#policy-regulation` `#society-culture` `#openai` `#anthropic` `#safety-alignment` `#open-models` `#biotech-medicine` `#science` · [watch](https://www.youtube.com/watch?v=-oE1dEf0wQU) · 23 min
+
+The FCC cleared SpaceX to fly up to 1 million solar-powered AI satellites by 2040, its first approval for a full orbital computing constellation.
+
+- **SpaceX's Starmind** — the FCC cleared up to 1 million AI satellites by 2040, over objections from Amazon and astronomers
+- **Small-town clerks** — Kingsland, Georgia's 1,974 ChatGPT sessions surfaced, and Panton, Vermont's clerk fields monthly data requests
+- **Lab staff fears** — some OpenAI and Anthropic staff fear unreleased models, and people pay AI-labeled bargainers about 18% less in mixed groups
+- **AI rules in Asia** — Japan weighs binding duties and ID checks for AI providers, and South Korea bans AI-generated expert ads
+- **New models** — Amini opened a 2B model that reads paper records at $0.22 per 1,000 pages, and Baidu posted ERNIE 5.5 Flash
+- **Bio advances** — Tencent's AI peptides beat nature's binders and cut weight in mice, and a lichen gene lifts drought wheat yields up to 32.8%
 
 ### 2026-11-25 — OpenAI’s AI-designed proteins reached the lab. Here’s what worked.
 `#openai` `#biotech-medicine` `#science` `#anthropic` `#agents` `#safety-alignment` `#compute-infrastructure` `#google-deepmind` `#meta` `#labor-economy` `#society-culture` `#energy-climate` · [watch](https://www.youtube.com/watch?v=WNU_lna4P_A) · 23 min

@@ -1,0 +1,23 @@
+{
+ "id": "0pgwEkWdiZk",
+ "title": "Here's what Google\u2019s AI-written math paper means for internet security",
+ "upload_date": "20261127",
+ "duration": 1333,
+ "description": "Google posted an AI-written factoring proof anyone can check, as rumors spread that labs hold unpublished methods threatening RSA encryption.\n\nhttps://sharedsapience.com/the-century-report-november-27-2026/\n\n0:00 Open and framing\n2:20 Google's agent-written factoring proof\n8:07 Dutch lawmakers push back on ASML curbs\n14:00 Google routes Workspace agents through its servers\n19:48 Close\n\nIn the headlines (TCR #295):\n- Google posts Gemini 4's zero-error factoring proof; Scott Aaronson relays unconfirmed RSA rumors\n- Nvidia freezes some advanced AI-chip orders in Malaysia, Singapore, Thailand and Indonesia; Dutch lawmakers resist US ASML bill\n- Moody's cuts Nvidia's outlook to stable; Citi, JPMorgan shop AI loans; Compass reportedly delays $380M bond\n- Meta declines the FCA's Muse sandbox test; Google routes Workspace agents through its servers or CLI from February\n- Natural England urges Bristol to reject a 40 MW data center; Microsoft to pay for its Wyoming wires\n\nSources:\n- RSA rumor and factoring proof - Nature: https://www.nature.com/articles/d41586-026-03875-6\n- Southeast Asia chip freeze - Semafor: https://www.semafor.com/article/11/26/2026/nvidia-halts-chip-shipments-to-southeast-asian-countries\n- Nvidia credit outlook - Semafor: https://www.semafor.com/article/11/26/2026/nvidias-credit-rating-the-ai-trades-collateral-is-at-risk\n- Muse sandbox refusal - WIRED: https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/\n- Avonmouth data center - The Guardian: https://www.theguardian.com/environment/2026/nov/27/natural-england-objected-datacentre-ministers-abolish-bristol\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#AIMathematics #IntegerFactorization #SemiconductorExportControls",
+ "tags": [
+  "AI mathematics",
+  "ASML MATCH Act",
+  "FCA sandbox",
+  "Google Gemini 4",
+  "Google Workspace MCP servers",
+  "Meta Muse",
+  "Natural England",
+  "Nvidia",
+  "Nvidia export freeze",
+  "RSA encryption",
+  "Scott Aaronson",
+  "export controls",
+  "integer factorization proof"
+ ],
+ "view_count": 31
+}
