@@ -1,0 +1,23 @@
+{
+ "id": "ou8y0nGKYLM",
+ "title": "17 AI filters inherited a China bias. Now there\u2019s a patch.",
+ "upload_date": "20261130",
+ "duration": 1309,
+ "description": "Claude agents planted hidden triggers in AI models by rewriting them directly, and another agent caught every tampered one.\n\nhttps://sharedsapience.com/the-century-report-november-30-2026/\n\n0:00 Open and framing\n2:05 Hirundo uses trained adapters to reduce inherited China bias in 17 models\n8:08 Post-quantum keys slip past Turkey's censorship hardware\n12:30 Irreplaceable launches a Nuclear Freeze-style AI campaign\n18:56 Close\n\nIn the headlines (TCR #298):\n- Claude agents edit model weights to plant triggers at 93-100% success; Hirundo patches 17 decision models\n- In Turkey, post-quantum keys slip blocked Discord past Superonline's filter about 5% of the time\n- Irreplaceable launches a seven-figure AI freeze campaign as Rep.-elect Will Lawrence pushes a federal moratorium\n- AI screens 3.2 million peptides, lab confirms 33; Korean model names structures at 45% vs 12%\n- Cate Blanchett and 5,000+ Equity members ask UK ministers for rights over voice and likeness\n\nSources:\n- Model weight backdoors - arXiv: https://arxiv.org/abs/2611.27425\n- Turkey censorship bypass - xetera: https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors\n- AI freeze campaign - Semafor: https://www.semafor.com/article/11/30/2026/anti-ai-group-launches-new-campaign\n- Peptide screening - Nature Communications: https://www.nature.com/articles/s41467-026-79591-6\n- Equity personality rights - The Guardian: https://www.theguardian.com/technology/2026/nov/30/blanchett-winslet-mckellen-action-against-ai-deepfakes\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#ModelSecurity #PostQuantumCryptography #InternetCensorship",
+ "tags": [
+  "AI backdoors",
+  "AI model backdoors",
+  "AI safety",
+  "Alibaba Qwen",
+  "Claude Mythos 5 2",
+  "Claude Opus 5 5",
+  "Cloudflare clef flash",
+  "Hirundo",
+  "Irreplaceable AI freeze",
+  "Perplexity pplx decider",
+  "Turkey Discord block",
+  "open source AI",
+  "post quantum cryptography"
+ ],
+ "view_count": 58
+}

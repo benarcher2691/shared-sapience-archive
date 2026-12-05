@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 268
-- **Date range:** Mar 7, 2026 → Nov 28, 2026
-- **Last updated:** 2026-11-28
+- **Videos summarized:** 276
+- **Date range:** Mar 7, 2026 → Dec 5, 2026
+- **Last updated:** 2026-12-05
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,121 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 164 |
-| `#energy-climate` | Energy & climate | 163 |
-| `#biotech-medicine` | Biotech & medicine | 150 |
-| `#policy-regulation` | Policy & regulation | 132 |
-| `#openai` | OpenAI | 116 |
-| `#science` | Science | 110 |
-| `#safety-alignment` | Safety & alignment | 104 |
-| `#cybersecurity` | Cybersecurity | 98 |
-| `#agents` | AI agents | 97 |
-| `#compute-infrastructure` | Compute infrastructure | 94 |
-| `#markets-finance` | Markets & finance | 81 |
-| `#open-models` | Open models | 79 |
-| `#chips` | Chips / semiconductors | 78 |
-| `#labor-economy` | Labor & economy | 76 |
-| `#society-culture` | Society & culture | 75 |
-| `#legal-courts` | Legal & courts | 74 |
-| `#google-deepmind` | Google / DeepMind | 60 |
-| `#robotics` | Robotics | 46 |
-| `#export-controls` | Export controls | 40 |
-| `#meta` | Meta | 38 |
-| `#xai-musk` | xAI / Musk | 29 |
-| `#space` | Space | 10 |
-| `#essay` | Essays (non-news) | 8 |
+| `#anthropic` | Anthropic | 168 |
+| `#energy-climate` | Energy & climate | 165 |
+| `#biotech-medicine` | Biotech & medicine | 153 |
+| `#policy-regulation` | Policy & regulation | 138 |
+| `#openai` | OpenAI | 122 |
+| `#science` | Science | 114 |
+| `#safety-alignment` | Safety & alignment | 108 |
+| `#cybersecurity` | Cybersecurity | 104 |
+| `#agents` | AI agents | 100 |
+| `#compute-infrastructure` | Compute infrastructure | 97 |
+| `#markets-finance` | Markets & finance | 84 |
+| `#open-models` | Open models | 83 |
+| `#chips` | Chips / semiconductors | 82 |
+| `#society-culture` | Society & culture | 80 |
+| `#labor-economy` | Labor & economy | 78 |
+| `#legal-courts` | Legal & courts | 76 |
+| `#google-deepmind` | Google / DeepMind | 62 |
+| `#robotics` | Robotics | 47 |
+| `#export-controls` | Export controls | 41 |
+| `#meta` | Meta | 39 |
+| `#xai-musk` | xAI / Musk | 30 |
+| `#space` | Space | 11 |
+| `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 268 because most episodes carry several tags.
+> Counts sum to more than 276 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-05 — Nvidia ties "material weaknesses" to Jensen Huang's conduct
+`#chips` `#markets-finance` `#legal-courts` `#openai` `#agents` `#science` `#safety-alignment` `#policy-regulation` `#labor-economy` `#biotech-medicine` · [watch](https://www.youtube.com/watch?v=vamG8SB05Ok) · 23 min
+
+Nvidia told the SEC that past sign-offs on its internal controls, its own and PwC's, should no longer be relied upon.
+
+- **Nvidia's control weaknesses** — Nvidia says past control sign-offs can't be relied on, and Jensen Huang said "I do not recall" 138 times
+- **OpenAI Dot's coding-theory record** — an always-on OpenAI Dot beat a coding-theory record with a 633-word code, and ETH Zurich audits AI proofs
+- **Apollo and OpenAI's testing** — Apollo Research says OpenAI limited its test to part of one model's training, as Congress drafts testing bills
+- **AI promises in footnotes** — Semafor found $3 trillion in AI commitments in Big Tech footnotes, and the OECD models a 0.7-point growth hit
+- **Kidney cancer AI** — Cambridge's RADAR found all 13 confirmed kidney cancers among 3,999 people on dye-free CT scans
+
+### 2026-12-05 — Follow the future with The Century Report
+`#essay` · [watch](https://www.youtube.com/watch?v=wdb03zPLi8I) · 0 min
+
+A 20-second channel promo inviting viewers to follow The Century Report at thecenturyreport.com.
+
+### 2026-12-04 — Bitcoin sank 14% on a hunch. Stronger encryption is already here.
+`#cybersecurity` `#markets-finance` `#policy-regulation` `#openai` `#chips` `#compute-infrastructure` `#open-models` `#labor-economy` `#meta` `#society-culture` · [watch](https://www.youtube.com/watch?v=GnhQHBu8vCk) · 23 min
+
+Bitcoin fell more than 14% to $50,700 after a US encryption advisory, as Cloudflare moved its quantum-safe deadline from 2029 to 2027.
+
+- **Post-quantum deadline** — Cloudflare moved its post-quantum deadline to 2027 as Bitcoin fell over 14% to $50,700 after a US encryption advisory
+- **AI in public decisions** — Bavaria allows AI in discretionary calls like child-welfare risk, and India's RBI set rules for opaque models
+- **OpenAI's revenue** — revenue sits flat at a $50 billion pace while Nvidia B200 rents climb to $8.92 an hour
+- **Big open models on small hardware** — Axel Labs ran the 748B DeepSeek-V4.1-Flash on one RTX 4090, a server processor and about 500 GB of memory, and Alibaba opened Apache-licensed Qwen4
+- **AI-linked job cuts** — employers named AI in 20,992 November job cuts, and Goldman Sachs counts 208,000 since May 2023
+- **Kids and AI** — Amazon makes AI toys for under-14s prove their filters, and Meta's Oversight Board faults teen safeguards
+
+### 2026-12-03 — Nvidia’s chip fight misses the AI anyone can already download
+`#chips` `#export-controls` `#policy-regulation` `#cybersecurity` `#openai` `#google-deepmind` `#society-culture` `#agents` `#open-models` `#energy-climate` `#compute-infrastructure` · [watch](https://www.youtube.com/watch?v=o5IsoNMbrqM) · 23 min
+
+Nvidia's Jensen Huang acknowledged reports of chip smuggling under oath, after a 2025 denial, as lawmakers push curbs into the defense bill.
+
+- **Huang's testimony** — Jensen Huang acknowledged reports of chip smuggling under oath after nearly 12 hours of questions
+- **Post-quantum backing** — eight companies including OpenAI and Google back post-quantum encryption, and age 1.4 makes it the key-generation default
+- **Wikipedia translations** — AI-assisted translations carry 27% more into ten languages but add half as much beyond English, losing local detail
+- **Self-improvement benchmarks** — Scale AI's RSI Bench scores GPT-6.2 Astra at 29.7%, and Microsoft's open Freehand harness cuts cost 49%
+- **Recording wearables** — Apple's Siri Recap summarized strangers' talk in a 404 Media test, and UK Parliament bars recording wearables
+- **Data-center emissions** — Europe's planned data centers could add Belgium's emissions, and a UN complaint targets OpenAI
+
+### 2026-12-02 — What AI’s $50 cyber test could mean for you
+`#cybersecurity` `#openai` `#safety-alignment` `#open-models` `#anthropic` `#markets-finance` `#biotech-medicine` `#policy-regulation` `#energy-climate` `#compute-infrastructure` `#chips` `#space` `#xai-musk` · [watch](https://www.youtube.com/watch?v=B1c59m0f7nk) · 21 min
+
+On its fastest run, OpenAI's GPT-6.2 Astra solved Britain's hardest government-built cyber challenge in 5 hours 18 minutes for about $50 in AI tokens.
+
+- **Astra's cyber test** — GPT-6.2 Astra's fastest run cleared the UK AI Security Institute's hardest cyber test in 5h 18m for about $50 in tokens
+- **Amazon's Ergo** — Amazon opened the weights of Ergo, a 1.1-trillion-parameter model, and put Claude in customer data centers
+- **AI spending** — Moody's puts 2027 AI spending above $1 trillion against $644 billion in cash flow, and Carlyle steps back
+- **CaRi-Heart on the NHS** — NICE backs it for England's cardiac CT scans, and Oxford suggests 129 fewer deaths per 5,000 scans
+- **Permitting reform** — the House passed permitting reform 249-176, making computing loads over 20 MW pay for the grid growth they trigger
+- **Chips in orbit** — Nvidia details Kyber Galaxy, 72 space-hardened GPUs for SpaceX launches from 2027
+
+### 2026-12-01 — The best part of Anthropic’s AI safety plan isn’t the wait
+`#anthropic` `#safety-alignment` `#policy-regulation` `#openai` `#cybersecurity` `#google-deepmind` `#science` `#robotics` `#society-culture` · [watch](https://www.youtube.com/watch?v=qFJitqC2Z-A) · 22 min
+
+Anthropic delayed pretraining for its next frontier model by at least six weeks and asked Congress to consider an initial 60-to-90-day wait before significantly more capable frontier models help improve future frontier models.
+
+- **Anthropic's waiting period** — pretraining for its next frontier model moves to January, and it asks Congress to consider an initial 60-to-90-day wait before more capable models help improve future ones; OpenAI and Burnham follow
+- **Lattice attack cost** — cryptographers find Anthropic's quantum lattice attack would need over 2^1000 operations
+- **Breaches** — Andy Burnham says AI enabled the DWP benefits hack locking out claimants, and Canada and the College Board report breaches
+- **Robotic chemistry** — Gemini 4 Argon and Molecule.one's robotic lab confirmed a one-pot reaction in 31 days
+- **AI-made glut** — Valve canceled Steam Next Fest, and ICLR rejects a top-tenth paper one time in four
+
+### 2026-11-30 — 17 AI filters inherited a China bias. Now there’s a patch.
+`#anthropic` `#agents` `#safety-alignment` `#cybersecurity` `#policy-regulation` `#society-culture` `#biotech-medicine` `#science` · [watch](https://www.youtube.com/watch?v=ou8y0nGKYLM) · 22 min
+
+Claude agents planted hidden triggers in AI models by rewriting them directly, and another agent caught every tampered one.
+
+- **Model-weight backdoors** — Claude agents edited model weights to plant triggers at 93-100% success, another agent caught every tampered one, and Hirundo patched inherited China bias in 17 decision models
+- **Censorship bypass** — in Turkey, post-quantum keys slip blocked Discord past Superonline's filter about 5% of the time
+- **AI freeze campaign** — Irreplaceable launched a seven-figure Nuclear Freeze-style campaign as Rep.-elect Will Lawrence pushes a federal moratorium
+- **Peptides and structures** — AI screened 3.2 million peptides with 33 confirmed in the lab, and a Korean model names structures at 45% vs 12%
+- **Voice and likeness** — Cate Blanchett and 5,000+ Equity members ask UK ministers for rights over voice and likeness
+
+### 2026-11-29 — Five open models hid malware. A free scanner exposed them.
+`#open-models` `#cybersecurity` `#anthropic` `#science` `#legal-courts` `#society-culture` `#openai` · [watch](https://www.youtube.com/watch?v=HYCosEj5SlU) · 23 min
+
+A researcher scanned 3.3 million Hugging Face repositories and found five AI models hiding malware, which Hugging Face has since disabled.
+
+- **Poisoned Hugging Face models** — Root0ne scanned 3.3 million repositories and found five models with poisoned templates and 2,428 downloads
+- **Claude sabotage claims** — Anthropic's Edwin Arbus denied Claude is trained to sabotage work and confirmed Fable 5.2's research limits
+- **Knuth's errata pause** — Donald Knuth paused error reports filed after November 25 as LLM-aided readers outpace him
+- **Face scanning** — the Delhi High Court limited Bajaj's face scanning, and Sainsbury's staff misread a Facewatch alert
+- **GigaChat 4** — Sber released the 708-billion-parameter weights under the MIT license
+- **OpenAI countersues Apple** — alleging Apple pressured suppliers to shun OpenAI's devices
 
 ### 2026-11-28 — Why Belgium stopped Google’s nearly finished data center
 `#google-deepmind` `#compute-infrastructure` `#energy-climate` `#openai` `#science` `#policy-regulation` `#legal-courts` `#chips` `#labor-economy` · [watch](https://www.youtube.com/watch?v=J6u2916iWHY) · 23 min

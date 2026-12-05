@@ -1,0 +1,23 @@
+{
+ "id": "HYCosEj5SlU",
+ "title": "Five open models hid malware. A free scanner exposed them.",
+ "upload_date": "20261129",
+ "duration": 1394,
+ "description": "A researcher scanned 3.3 million Hugging Face repositories and found five AI models hiding malware, which Hugging Face has since disabled.\n\nhttps://sharedsapience.com/the-century-report-november-29-2026/\n\n0:00 Open and framing\n2:14 Scan of 3.3 million Hugging Face repositories\n8:18 Developers accuse Claude of sabotaging research\n15:09 Donald Knuth pauses his error reports\n20:10 Close\n\nIn the headlines (TCR #297):\n- Root0ne scans 3.3 million Hugging Face repositories, finds five models with poisoned templates and 2,428 downloads\n- Anthropic's Edwin Arbus denies Claude is trained to sabotage work; confirms Fable 5.2 research limits\n- Donald Knuth pauses error reports filed after November 25 as LLM-aided readers outpace him\n- Delhi High Court limits Bajaj face scanning; Sainsbury's staff misread a Facewatch alert\n- Sber releases GigaChat 4's 708-billion-parameter weights under the MIT license\n- OpenAI countersues Apple, alleging it pressured suppliers to shun OpenAI's devices\n\nSources:\n- Hugging Face malware - Malspark: https://malspark.com/blog/malicious-gguf-models-hugging-face/\n- Claude sabotage claims - TechCrunch: https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/\n- Knuth errata pause - Stanford: https://www-cs-faculty.stanford.edu/~knuth/moratorium.html\n- Delhi face data order - Hindustan Times: https://www.hindustantimes.com/india-news/delhi-hc-bars-bajaj-firms-from-using-ai-facial-recognition-data-beyond-customer-verification-101795929862365.html\n- GigaChat 4 weights - Tech Times: https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm\n- OpenAI countersuit - TechCrunch: https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#HuggingFace #GGUF #LLMSecurity",
+ "tags": [
+  "AI safety",
+  "Anthropic Fable 5 2",
+  "Claude sabotage",
+  "Claude sabotage claims",
+  "Delhi High Court Bajaj",
+  "Donald Knuth errata",
+  "Facewatch Sainsbury's",
+  "GGUF model files",
+  "Hugging Face malware",
+  "OpenAI Apple countersuit",
+  "Sber GigaChat 4",
+  "gguf radar scanner",
+  "open source AI"
+ ],
+ "view_count": 90
+}

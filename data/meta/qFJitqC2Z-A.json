@@ -1,0 +1,22 @@
+{
+ "id": "qFJitqC2Z-A",
+ "title": "The best part of Anthropic\u2019s AI safety plan isn\u2019t the wait",
+ "upload_date": "20261201",
+ "duration": 1333,
+ "description": "Anthropic delayed pretraining for its next frontier model by at least six weeks and asked Congress to consider an initial 60-to-90-day wait before significantly more capable frontier models help improve future frontier models.\n\nhttps://sharedsapience.com/the-century-report-december-1-2026/\n\n0:00 Open and framing\n2:09 Anthropic asks Congress for a waiting period\n8:11 Anthropic's lattice attack and its universe-length cost\n13:24 Burnham says AI enabled the hack locking out UK benefit claimants\n19:23 Close\n\nIn the headlines (TCR #299):\n- Anthropic delays pretraining for its next frontier model to January, asks Congress to consider an initial 60-to-90-day wait before significantly more capable frontier models help improve future frontier models; OpenAI and Burnham follow\n- Anthropic's quantum lattice attack would need over 2^1000 operations, cryptographers find\n- Andy Burnham says AI enabled the DWP benefits hack; Canada and the College Board report breaches\n- Gemini 4 Argon and Molecule.one's robotic lab confirm a one-pot reaction in 31 days\n- Valve cancels Steam Next Fest; ICLR rejects a top-tenth paper one time in four\n\nSources:\n- Anthropic pacing essay - Dario Amodei: https://darioamodei.com/post/we-must-pace-the-frontier-part-2\n- Lattice attack cost - New Scientist: https://www.newscientist.com/article/2601605-ai-threat-to-cryptography-revealed-as-massively-impractical/\n- DWP benefits hack - The Guardian: https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham\n- AI chemistry discovery - Molecule.one: https://molecule.one/posts/near-autonomous-chemical-reaction-discovery-with-gemini-and-maria\n- Steam Next Fest canceled - Ars Technica: https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#FrontierAI #Anthropic #AIAlignment",
+ "tags": [
+  "AI regulation",
+  "AI safety",
+  "AI waiting period",
+  "ARTEX",
+  "Andy Burnham Manchester",
+  "Anthropic",
+  "College Board breach",
+  "Cryptography Incident Review",
+  "DWP benefits hack",
+  "Dario Amodei",
+  "OpenAI superintelligence",
+  "post quantum cryptography"
+ ],
+ "view_count": 66
+}
