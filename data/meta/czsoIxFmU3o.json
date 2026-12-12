@@ -1,0 +1,23 @@
+{
+ "id": "czsoIxFmU3o",
+ "title": "AI found encryption weaknesses. The upgrade is already starting.",
+ "upload_date": "20261206",
+ "duration": 1385,
+ "description": "Anthropic and OpenAI say their testing found weaknesses in encryption now in use, and moved their own upgrade up to the first half of 2027.\n\nhttps://sharedsapience.com/the-century-report-december-6-2026/\n\n0:00 Open and framing\n2:18 Anthropic and OpenAI move encryption upgrade to 2027\n8:32 S\u00e3o Paulo court shuts 14 fake-doctor channels\n13:54 MI6 chief Blaise Metreweli asks for outside AI testing\n20:35 Close\n\nIn the headlines (TCR #304):\n- Anthropic and OpenAI move their encryption upgrade up to 2027; Chrome adopts a stronger default and OpenSSH changes its development default\n- A S\u00e3o Paulo judge orders Google to shut 14 fake-doctor YouTube channels and pay 2 million reais\n- MI6 chief Blaise Metreweli asks for outside AI testing before release as London marchers seek AI rules\n- Britain funds 11 quantum builders with \u00a3140 million and will test prototypes before buying up to \u00a31 billion\n- BCaCAD, a breast-cancer model, lifts a non-academic hospital's diagnostic agreement from 0.73 to 0.84\n\nSources:\n- Encryption migration - The Guardian: https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards\n- Fake-doctor channels - Latin American Post: https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/\n- MI6 chief on AI - The Guardian: https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning\n- UK quantum funding - The Quantum Insider: https://thequantuminsider.com/2026/12/05/uk-backs-11-firms-with-140-million-to-build-and-test-quantum-computers/\n- Breast-cancer pathology - Nature Communications: https://www.nature.com/articles/s41467-026-79748-3\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#PostQuantumCryptography #Deepfakes #AIRegulation",
+ "tags": [
+  "AI deepfakes",
+  "AI regulation",
+  "Anthropic OpenAI joint",
+  "Chrome signing key",
+  "MI6 Blaise Metreweli",
+  "March Against the Machines",
+  "Matthew Prince Cloudflare",
+  "OpenSSH P 384",
+  "S o Paulo court Google ruling",
+  "YouTube fake AI doctors",
+  "cybersecurity",
+  "elliptic curve cryptography",
+  "post quantum cryptography"
+ ],
+ "view_count": 93
+}

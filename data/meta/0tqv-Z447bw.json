@@ -1,0 +1,24 @@
+{
+ "id": "0tqv-Z447bw",
+ "title": "AI is making encryption safer. The NSA wants first look.",
+ "upload_date": "20261207",
+ "duration": 1323,
+ "description": "The NSA is weighing first sight of any major AI code-breaking result, after Google, OpenAI and Anthropic paused that work at its request.\n\nhttps://sharedsapience.com/the-century-report-december-7-2026/\n\n0:00 Open and framing\n2:13 NSA weighs clearances for AI code-breaking\n8:43 Anthropic publishes its loss curve\n14:02 SQLite's last all-human release\n19:52 Close\n\nIn the headlines (TCR #305):\n- NSA weighs first look at AI code-breaking as Axios says several unreleased models were pulled back\n- Anthropic's loss curve: three Sonnets score 130, 133, 140; Sam Altman calls for shared limits\n- D. Richard Hipp's SQLite team clears about 20 AI-found bug reports a day with supervised agents\n- UK Business Secretary Jonathan Reynolds rejects a law requiring pre-release AI tests to keep early access\n- A graph network and a language model design a copper-hafnium catalyst: 63% of charge into ethylene\n\nSources:\n- NSA cryptography plans - Reuters via Yahoo News: https://www.yahoo.com/news/politics/articles/exclusive-us-nsa-weighing-restrictions-200234818.html\n- Anthropic loss curve - Anthropic: https://www.anthropic.com/research/measuring-capabilities-pacing-frontier\n- SQLite bug reports - HackerNoon: https://hackernoon.com/the-last-human-release-of-sqlite\n- UK pre-release testing - The Guardian: https://www.theguardian.com/technology/2026/dec/06/business-secretary-jonathan-reynolds-rejects-calls-new-uk-law-regulate-ai\n- Copper-hafnium catalyst - Nature Communications: https://www.nature.com/articles/s41467-026-79906-7\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#FrontierAI #NSA #ModelEvaluations",
+ "tags": [
+  "AI code breaking",
+  "AI regulation",
+  "Anthropic pretraining loss",
+  "Artex CIA FBI breaches",
+  "Axios NSA model review",
+  "Jared Kaplan",
+  "Jonathan Reynolds AI testing",
+  "NSA",
+  "NSA AI cryptography",
+  "SQLite",
+  "SQLite D Richard Hipp",
+  "Sam Altman recursive self",
+  "copper hafnium catalyst",
+  "cybersecurity"
+ ],
+ "view_count": 60
+}

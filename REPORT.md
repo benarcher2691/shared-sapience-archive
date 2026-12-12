@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 276
-- **Date range:** Mar 7, 2026 → Dec 5, 2026
-- **Last updated:** 2026-12-05
+- **Videos summarized:** 282
+- **Date range:** Mar 7, 2026 → Dec 11, 2026
+- **Last updated:** 2026-12-12
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,102 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 168 |
-| `#energy-climate` | Energy & climate | 165 |
-| `#biotech-medicine` | Biotech & medicine | 153 |
-| `#policy-regulation` | Policy & regulation | 138 |
-| `#openai` | OpenAI | 122 |
-| `#science` | Science | 114 |
-| `#safety-alignment` | Safety & alignment | 108 |
-| `#cybersecurity` | Cybersecurity | 104 |
-| `#agents` | AI agents | 100 |
-| `#compute-infrastructure` | Compute infrastructure | 97 |
-| `#markets-finance` | Markets & finance | 84 |
-| `#open-models` | Open models | 83 |
-| `#chips` | Chips / semiconductors | 82 |
-| `#society-culture` | Society & culture | 80 |
+| `#anthropic` | Anthropic | 173 |
+| `#energy-climate` | Energy & climate | 169 |
+| `#biotech-medicine` | Biotech & medicine | 156 |
+| `#policy-regulation` | Policy & regulation | 142 |
+| `#openai` | OpenAI | 127 |
+| `#science` | Science | 118 |
+| `#safety-alignment` | Safety & alignment | 113 |
+| `#cybersecurity` | Cybersecurity | 110 |
+| `#agents` | AI agents | 102 |
+| `#compute-infrastructure` | Compute infrastructure | 100 |
+| `#chips` | Chips / semiconductors | 85 |
+| `#markets-finance` | Markets & finance | 85 |
+| `#open-models` | Open models | 84 |
+| `#society-culture` | Society & culture | 82 |
+| `#legal-courts` | Legal & courts | 80 |
 | `#labor-economy` | Labor & economy | 78 |
-| `#legal-courts` | Legal & courts | 76 |
-| `#google-deepmind` | Google / DeepMind | 62 |
+| `#google-deepmind` | Google / DeepMind | 65 |
 | `#robotics` | Robotics | 47 |
-| `#export-controls` | Export controls | 41 |
-| `#meta` | Meta | 39 |
-| `#xai-musk` | xAI / Musk | 30 |
+| `#export-controls` | Export controls | 43 |
+| `#meta` | Meta | 40 |
+| `#xai-musk` | xAI / Musk | 32 |
 | `#space` | Space | 11 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 276 because most episodes carry several tags.
+> Counts sum to more than 282 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-11 — Nvidia wants to rent out its newest AI servers. Here’s the trade-off
+`#chips` `#export-controls` `#compute-infrastructure` `#anthropic` `#safety-alignment` `#google-deepmind` `#openai` `#science` `#biotech-medicine` `#energy-climate` `#cybersecurity` · [watch](https://www.youtube.com/watch?v=uuGUhvs1Lqs) · 23 min
+
+Nvidia plans to keep ownership of the servers it supplies to regional clouds, Jensen Huang told House lawmakers, and he conceded its chips reached China.
+
+- **Nvidia keeps its servers** — Nvidia plans to own the systems it supplies regional clouds, and Jensen Huang conceded chips were diverted to China
+- **Filtering training data** — Anthropic filtered 3% of training data to cut harmful test outputs, and across 17 models, lies rose with compute
+- **AlphaFold Kinome** — 150M+ cell-signal predictions mapping the switches inside cells, while OpenAI's GPT-6.2 Astra approaches expert map resolutions on simpler specimens
+- **Data-center demand** — Nscale paused its West Virginia campus for Anthropic, and Ofgem counts 75.8 GW in UK data-center requests
+- **Australian cyberattacks** — an attack knocked out 20+ Woolworths systems, and at least 17 attacks hit Australian businesses in a week
+
+### 2026-12-10 — AI that rivals Claude Mythos 5 at hacking is free to download
+`#cybersecurity` `#open-models` `#anthropic` `#chips` `#legal-courts` `#markets-finance` `#compute-infrastructure` `#policy-regulation` `#openai` `#energy-climate` · [watch](https://www.youtube.com/watch?v=chVxbF1HqpQ) · 23 min
+
+Attacks reached unemployment systems in at least 17 US states, and at least seven took their claims portals offline.
+
+- **Unemployment portal attacks** — attacks hit 17 states' systems, and the UK found the open Kimi K3.1 Pro matches Claude Mythos 5 on AISI's simulated networks
+- **Nvidia's delayed filing** — it lists SEC, Justice and Commerce probes and cuts Jensen Huang's pay to $1
+- **Token use** — Ramp and Citadel data show token use up 89% on flat spending as the price per token falls 47%
+- **Data-center moratorium bill** — Sen. Josh Hawley introduced a conditional federal moratorium, and OpenAI posted a 0.33 watt-hour median query
+- **Government AI** — New York proposes 516 AI-assisted rule changes, and Australia's automated-decision disclosure rules take effect
+- **Quantum-safe targets** — India's central bank panel set a 2029 target, and Ethereum backs an early-2027 upgrade
+
+### 2026-12-09 — Banning Claude from testing will only make encryption weaker
+`#anthropic` `#cybersecurity` `#safety-alignment` `#policy-regulation` `#chips` `#export-controls` `#legal-courts` `#science` `#xai-musk` `#compute-infrastructure` `#energy-climate` · [watch](https://www.youtube.com/watch?v=bvUW_dOMx4Q) · 25 min
+
+Anthropic now bars Claude from developing new ways to break widely used encryption, and cryptographers say routine research is being refused.
+
+- **Claude's code-breaking ban** — Anthropic bars Claude from new code-breaking work, a rule it says touches under 0.006% of Opus sessions
+- **Federal AI safety law** — Microsoft's Brad Smith asks for legislation by mid-2027, and Beijing backs a global framework
+- **Megaspeed charges** — prosecutors charged three in a $2.5 billion diversion of Nvidia-equipped servers
+- **Alpöge's eight claims** — Anthropic's Levent Alpöge posted eight AI-assisted number-theory claims without proofs or Lean files
+- **Colossus 2 from orbit** — MIT measured about 870 kg of nitrogen oxides an hour from the data center's exhaust
+
+### 2026-12-08 — An Iowa musician says 6 words got Udio to play his chorus
+`#xai-musk` `#legal-courts` `#society-culture` `#meta` `#agents` `#openai` `#safety-alignment` `#cybersecurity` `#biotech-medicine` · [watch](https://www.youtube.com/watch?v=vFfklX_3vD4) · 21 min
+
+The New York Times is seeking billions from SpaceX's AI company, saying Grok recites its reporting verbatim and pulls readers away.
+
+- **AI copyright suits** — the New York Times sued SpaceXSI over Grok, musician Zanther sued Udio, and Suno backs YouTube's payout cut for fully AI music
+- **Agents outpace reviewers** — Meta's agent contributed two-thirds of an efficiency target, and hex.pm traced 69 exploit requests to an agent
+- **A "stopping point"** — OpenAI's Jakub Pachocki called for one, and Mustafa Suleyman warns agents could buy their own compute
+- **Cyberattacks** — LG Energy Solution halted global output after an attack, and NATO's Mark Rutte warned on encryption
+- **Hearing gene therapy** — in a Nature Medicine trial, a 10-microliter dose improved hearing-test responses in all 8 people born deaf
+
+### 2026-12-07 — AI is making encryption safer. The NSA wants first look.
+`#cybersecurity` `#policy-regulation` `#google-deepmind` `#openai` `#anthropic` `#safety-alignment` `#agents` `#science` `#energy-climate` · [watch](https://www.youtube.com/watch?v=0tqv-Z447bw) · 22 min
+
+The NSA is weighing first sight of any major AI code-breaking result, after Google, OpenAI and Anthropic paused that work at its request.
+
+- **NSA's first look** — the NSA weighs clearances for AI code-breaking as Axios says several unreleased models were pulled back
+- **Anthropic's loss curve** — three Sonnets score 130, 133 and 140, and Sam Altman calls for shared limits
+- **SQLite's last all-human release** — D. Richard Hipp's team clears about 20 AI-found bug reports a day with supervised agents
+- **UK pre-release testing** — Business Secretary Jonathan Reynolds rejected a law requiring tests, to keep early access
+- **AI-designed catalyst** — a graph network and a language model designed a copper-hafnium catalyst sending 63% of charge into ethylene
+
+### 2026-12-06 — AI found encryption weaknesses. The upgrade is already starting.
+`#cybersecurity` `#anthropic` `#openai` `#google-deepmind` `#legal-courts` `#society-culture` `#safety-alignment` `#policy-regulation` `#science` `#biotech-medicine` · [watch](https://www.youtube.com/watch?v=czsoIxFmU3o) · 23 min
+
+Anthropic and OpenAI say their testing found weaknesses in encryption now in use, and moved their own upgrade up to the first half of 2027.
+
+- **Encryption upgrade moves up** — Anthropic and OpenAI move theirs to 2027, Chrome adopts a stronger default, and OpenSSH changes its development default
+- **Fake-doctor channels** — a São Paulo judge ordered Google to shut 14 fake-doctor YouTube channels and pay 2 million reais
+- **Outside AI testing** — MI6 chief Blaise Metreweli asks for testing before release as London marchers seek AI rules
+- **UK quantum funding** — Britain funds 11 quantum builders with £140 million and will test prototypes before buying up to £1 billion
+- **Breast-cancer pathology** — the BCaCAD model lifted a non-academic hospital's diagnostic agreement from 0.73 to 0.84
 
 ### 2026-12-05 — Nvidia ties "material weaknesses" to Jensen Huang's conduct
 `#chips` `#markets-finance` `#legal-courts` `#openai` `#agents` `#science` `#safety-alignment` `#policy-regulation` `#labor-economy` `#biotech-medicine` · [watch](https://www.youtube.com/watch?v=vamG8SB05Ok) · 23 min

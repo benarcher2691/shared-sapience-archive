@@ -1,0 +1,24 @@
+{
+ "id": "bvUW_dOMx4Q",
+ "title": "Banning Claude from testing will only make encryption weaker",
+ "upload_date": "20261209",
+ "duration": 1508,
+ "description": "Anthropic now bars Claude from developing new ways to break widely used encryption, and cryptographers say routine research is being refused.\n\nhttps://sharedsapience.com/the-century-report-december-9-2026/\n\n0:00 Open and framing\n2:17 Anthropic bars Claude from new code-breaking\n8:44 Microsoft asks Congress for federal AI safety oversight\n15:58 Levent Alp\u00f6ge's eight number-theory claims\n21:58 Close\n\nIn the headlines (TCR #307):\n- Anthropic bars Claude from new code-breaking work, a rule it says touches under 0.006% of Opus sessions\n- Brad Smith of Microsoft asks for federal AI safety legislation by mid-2027; Beijing backs a global framework\n- Prosecutors charge three in a $2.5 billion diversion of Nvidia-equipped servers to Megaspeed\n- Anthropic's Levent Alp\u00f6ge posts eight AI-assisted number-theory claims without proofs or Lean files\n- MIT measures Colossus 2's exhaust from orbit: about 870 kg of nitrogen oxides an hour\n\nSources:\n- Claude cryptanalysis rule - Anthropic: https://claude.com/changelog/cyber-safeguards-cryptanalysis\n- Microsoft AI safety plan - Microsoft: https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/\n- Megaspeed indictment - Justice Department: https://www.justice.gov/usao-sdny/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china\n- Alp\u00f6ge number theory claims - New Scientist: https://www.newscientist.com/article/2603171-mathematician-reports-eight-career-defining-ai-assisted-solutions/\n- Colossus 2 from orbit - MIT News: https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from-space-1208\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#AISafety #Anthropic #DataCenters",
+ "tags": [
+  "AI regulation",
+  "AI safety",
+  "Anthropic Claude",
+  "Anthropic Claude usage policy",
+  "Brad Smith AI safety plan",
+  "China global AI safety",
+  "Claude cryptography ban",
+  "Dario Amodei AI pause",
+  "Levent Alp ge number theory",
+  "Microsoft federal AI safety",
+  "Paul Grubbs",
+  "abc conjecture",
+  "encryption",
+  "post quantum cryptography"
+ ],
+ "view_count": 21
+}
