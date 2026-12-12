@@ -70,6 +70,9 @@ def list_channel_ids(yt_dlp: str) -> list[str]:
 def fetch_meta(yt_dlp: str, video_id: str) -> dict:
     out = subprocess.run(
         [yt_dlp, "--skip-download", "--no-warnings",
+         # Metadata only: don't fail when YouTube offers this client no
+         # downloadable format ("Requested format is not available").
+         "--ignore-no-formats-error",
          "--extractor-args", EXTRACTOR_ARGS,
          "-J", f"https://www.youtube.com/watch?v={video_id}"],
         capture_output=True, text=True, check=True,
