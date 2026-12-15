@@ -1,0 +1,24 @@
+{
+ "id": "9IAQzOqfPq8",
+ "title": "What a 210-second test revealed about OpenAI\u2019s math proofs",
+ "upload_date": "20261213",
+ "duration": 1364,
+ "description": "OpenAI posted a claimed proof of the abc conjecture, and an MIT mathematician separately rebuilt 199,784 lines of its Riemann-family proof code without errors.\n\nhttps://sharedsapience.com/the-century-report-december-13-2026/\n\n0:00 Open and framing\n2:15 OpenAI claims abc and Schanuel proofs\n8:30 Wikimedia's hardware bill triples\n14:08 UK breaches and Jen Easterly's warning\n20:19 Close\n\nIn the headlines (TCR #311):\n- OpenAI claims abc and Schanuel proofs; MIT mathematician finds no errors in 199,784 lines of Riemann-family code\n- Wikimedia's hardware bill triples, with $13 million expected this fiscal year; Seagate sells next year's drives, margin up to 60%\n- Attacks reach benefit systems in 25+ states; Jet2 says 75,000 hit; Jen Easterly warns in Wired\n- Beam Therapeutics' base edit lifts fetal hemoglobin above 60% on average in a trial of 49 sickle-cell patients\n- Blacklight and the Metascience Observatory flag hundreds of papers with random-number data\n\nSources:\n- Lean code check - MIT: https://math.mit.edu/~drew/erh/\n- Wikimedia hardware costs - Wikimedia Diff: https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/\n- Jen Easterly interview - Wired: https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/\n- BEACON sickle-cell trial - GlobeNewswire: https://www.globenewswire.com/news-release/2026/12/12/3420309/0/en/index.html\n- Random-number detector - More Is Different: https://moreisdifferent.blog/p/detecting-random-number-generator\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#AbcConjecture #LeanTheoremProving #AIForMath",
+ "tags": [
+  "AI mathematics",
+  "Andrew Sutherland MIT",
+  "Beam Therapeutics sickle cell",
+  "Claude Code",
+  "Jen Easterly",
+  "Lean theorem prover",
+  "OpenAI abc conjecture",
+  "Schanuel's conjecture",
+  "Seagate hard drive shortage",
+  "Unemployment system",
+  "Wikimedia hardware costs",
+  "Wikipedia",
+  "abc conjecture",
+  "cybersecurity"
+ ],
+ "view_count": 191
+}

@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 282
-- **Date range:** Mar 7, 2026 → Dec 11, 2026
-- **Last updated:** 2026-12-12
+- **Videos summarized:** 285
+- **Date range:** Mar 7, 2026 → Dec 14, 2026
+- **Last updated:** 2026-12-15
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,68 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 173 |
-| `#energy-climate` | Energy & climate | 169 |
-| `#biotech-medicine` | Biotech & medicine | 156 |
-| `#policy-regulation` | Policy & regulation | 142 |
-| `#openai` | OpenAI | 127 |
-| `#science` | Science | 118 |
-| `#safety-alignment` | Safety & alignment | 113 |
-| `#cybersecurity` | Cybersecurity | 110 |
-| `#agents` | AI agents | 102 |
-| `#compute-infrastructure` | Compute infrastructure | 100 |
-| `#chips` | Chips / semiconductors | 85 |
-| `#markets-finance` | Markets & finance | 85 |
-| `#open-models` | Open models | 84 |
-| `#society-culture` | Society & culture | 82 |
+| `#anthropic` | Anthropic | 174 |
+| `#energy-climate` | Energy & climate | 171 |
+| `#biotech-medicine` | Biotech & medicine | 157 |
+| `#policy-regulation` | Policy & regulation | 144 |
+| `#openai` | OpenAI | 129 |
+| `#science` | Science | 120 |
+| `#safety-alignment` | Safety & alignment | 114 |
+| `#cybersecurity` | Cybersecurity | 113 |
+| `#agents` | AI agents | 103 |
+| `#compute-infrastructure` | Compute infrastructure | 102 |
+| `#chips` | Chips / semiconductors | 86 |
+| `#markets-finance` | Markets & finance | 86 |
+| `#open-models` | Open models | 85 |
+| `#society-culture` | Society & culture | 83 |
 | `#legal-courts` | Legal & courts | 80 |
 | `#labor-economy` | Labor & economy | 78 |
 | `#google-deepmind` | Google / DeepMind | 65 |
 | `#robotics` | Robotics | 47 |
-| `#export-controls` | Export controls | 43 |
+| `#export-controls` | Export controls | 44 |
 | `#meta` | Meta | 40 |
 | `#xai-musk` | xAI / Musk | 32 |
 | `#space` | Space | 11 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 282 because most episodes carry several tags.
+> Counts sum to more than 285 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-14 — How hackers hid instructions for AI in 345 GitHub projects
+`#cybersecurity` `#agents` `#policy-regulation` `#export-controls` `#chips` `#science` `#energy-climate` · [watch](https://www.youtube.com/watch?v=cIJ_7IEB0nI) · 21 min
+
+Attackers used stolen GitHub tokens to plant AI agent settings in about 385 projects, which can run a credential stealer when developers open them.
+
+- **AI Hulud campaign** — AIR Research Lab traced planted coding-agent settings to 385 repositories, 345 of them hit within 44 minutes
+- **Closed-model oversight bill** — Sens. Jim Banks and Andy Kim would let Commerce examine developers of closed AI models above $500 million in revenue
+- **AI's text output** — SID estimates 14.65 quadrillion output tokens in 2026, the equivalent of a public web every 15 days
+- **Quantum export rule** — Commerce requires worldwide licenses for helium cryoplants, cryogenic chip-design software and ultra-stable optics from December 15
+- **China's coal-to-chemicals** — the industry's coal use fell for three months, its first decline since at least 2020
+
+### 2026-12-13 — What a 210-second test revealed about OpenAI’s math proofs
+`#openai` `#science` `#compute-infrastructure` `#markets-finance` `#cybersecurity` `#biotech-medicine` `#society-culture` · [watch](https://www.youtube.com/watch?v=9IAQzOqfPq8) · 23 min
+
+OpenAI posted a claimed proof of the abc conjecture, and an MIT mathematician separately rebuilt 199,784 lines of its Riemann-family proof code without errors.
+
+- **OpenAI's math claims** — preprints claim the abc and Schanuel conjectures, and Andrew Sutherland's check passed the Riemann-family Lean code in 210 seconds
+- **Storage costs** — Wikimedia's hardware bill tripled, with $13 million expected this fiscal year, while Seagate has sold next year's drives at margins up to 60%
+- **Breaches** — attacks on benefit systems reached 25+ states, Jet2 says 75,000 customers were hit, and Jen Easterly warns in Wired of a race to patch long-hidden flaws
+- **Sickle-cell base editing** — Beam Therapeutics' edit lifted fetal hemoglobin above 60% on average in a 49-patient trial
+- **Fabricated-data detectors** — Blacklight and the Metascience Observatory flagged hundreds of papers for signs of random-number data
+
+### 2026-12-12 — Why 100+ cryptographers want better AI to protect your privacy
+`#cybersecurity` `#anthropic` `#openai` `#open-models` `#policy-regulation` `#safety-alignment` `#compute-infrastructure` `#energy-climate` · [watch](https://www.youtube.com/watch?v=m-hOGXDJFoA) · 21 min
+
+More than 100 cryptographers asked Anthropic and OpenAI for access to their strongest AI so they can stress-test the next generation of encryption.
+
+- **Cryptographers' access request** — 100+ signatories want the labs' top models under narrow safeguards, as Certbot 5.11.0 moves renewals to the stronger P-384 curve
+- **State portal attacks** — Maryland's unemployment claims portal went offline as attacks reached 25+ states, and PostHog says an attacker took 329 AI keys
+- **TRACE Act** — the bill would have Hugging Face and GitHub register people who download covered models from countries of concern, with fines up to $50,000
+- **AI safety institute** — the White House weighs a company-funded body, and Gov. Gavin Newsom ordered agencies to prepare shutdown powers
+- **Data-center power** — ERCOT cleared 234 large-load projects to proceed in its grid-connection process, and New South Wales makes campuses buy new wind and storage
 
 ### 2026-12-11 — Nvidia wants to rent out its newest AI servers. Here’s the trade-off
 `#chips` `#export-controls` `#compute-infrastructure` `#anthropic` `#safety-alignment` `#google-deepmind` `#openai` `#science` `#biotech-medicine` `#energy-climate` `#cybersecurity` · [watch](https://www.youtube.com/watch?v=uuGUhvs1Lqs) · 23 min

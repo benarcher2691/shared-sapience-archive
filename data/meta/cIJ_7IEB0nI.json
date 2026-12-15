@@ -1,0 +1,24 @@
+{
+ "id": "cIJ_7IEB0nI",
+ "title": "How hackers hid instructions for AI in 345 GitHub projects",
+ "upload_date": "20261214",
+ "duration": 1239,
+ "description": "Stolen GitHub keys let attackers plant AI agent settings in about 385 projects that can run a credential stealer when developers open them.\n\nhttps://sharedsapience.com/the-century-report-december-14-2026/\n\n0:00 Open and framing\n1:58 AI Hulud plants agent settings on GitHub\n7:11 Banks-Kim bill targets closed AI developers\n12:49 AI's projected output: a public web every 15 days\n17:58 Close\n\nIn the headlines (TCR #312):\n- AIR Research Lab: stolen GitHub tokens planted agent settings in 385 repositories, 345 in 44 minutes\n- Sens. Jim Banks and Andy Kim would let Commerce examine developers of closed AI models above $500 million in revenue\n- SID estimates 14.65 quadrillion AI output tokens in 2026, the equivalent of a public web every 15 days\n- Commerce requires worldwide licenses for helium cryoplants, cryogenic chip design and optics from Dec. 15\n- China's coal-to-chemicals industry cut coal use for three months, first decline since at least 2020\n\nSources:\n- AI Hulud campaign - AIR Research Lab: https://www.air.security/blog-posts/ai-hulud\n- Banks-Kim bill - Semafor: https://www.semafor.com/article/12/14/2026/bipartisan-proposal-could-block-ai-models\n- AI text estimate - SID: https://www.sid.ai/research/llm-output-vs-human-text\n- Quantum export rule - Federal Register: https://public-inspection.federalregister.gov/2026-25447.pdf\n- Coal-to-chemicals downturn - Carbon Brief: https://www.carbonbrief.org/analysis-how-a-surprise-downturn-in-coal-to-chemicals-helped-cut-chinas-co2\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#SoftwareSupplyChain #AIRegulation #QuantumComputing",
+ "tags": [
+  "AI Hulud",
+  "AI Hulud campaign",
+  "AI regulation",
+  "AIR Research Lab",
+  "Banks Kim AI bill",
+  "China coal to chemicals",
+  "Claude Code",
+  "Commerce Department AI",
+  "Cursor AI editor",
+  "GitHub",
+  "GitHub security",
+  "Quantum export controls",
+  "SID AI output estimate",
+  "cybersecurity"
+ ],
+ "view_count": 7
+}

@@ -1,0 +1,23 @@
+{
+ "id": "m-hOGXDJFoA",
+ "title": "Why 100+ cryptographers want better AI to protect your privacy",
+ "upload_date": "20261212",
+ "duration": 1283,
+ "description": "More than 100 cryptographers asked Anthropic and OpenAI for access to their strongest AI so they can stress-test the next generation of encryption.\n\nhttps://sharedsapience.com/the-century-report-december-12-2026/\n\n0:00 Open and framing\n2:11 100+ cryptographers ask Anthropic and OpenAI for access\n7:38 TRACE Act would register open-model downloads\n12:43 ERCOT advances 234 large projects\n18:32 Close\n\nIn the headlines (TCR #310):\n- 100+ cryptographers ask Anthropic and OpenAI for access; Certbot 5.11.0 moves renewals to P-384\n- Maryland's unemployment claims portal goes offline, 25+ states hit; PostHog says an attacker took 329 AI keys\n- TRACE Act would have Hugging Face and GitHub register users of covered models, fines up to $50,000\n- White House weighs a company-funded AI safety institute; Gavin Newsom readies shutdown powers\n- ERCOT advances 234 large projects; New South Wales makes campuses buy new wind and storage\n\nSources:\n- Cryptographers' access statement - cryptography-letter.ai: https://cryptography-letter.ai/\n- Maryland unemployment portal outage - The New York Times: https://www.nytimes.com/2026/12/11/business/economy/maryland-unemployment-insurance-cyberattack.html\n- TRACE Act - Rep. Josh Gottheimer: https://gottheimer.house.gov/posts/release-gottheimer-moolenaar-introduce-bipartisan-legislation-to-stop-cybercriminals-from-using-open-source-ai-hacking-tools\n- Industry-funded safety institute - Politico: https://www.politico.com/news/2026/12/11/white-house-weighs-ai-safety-01207240\n- ERCOT data-center review - DatacenterDynamics: https://www.datacenterdynamics.com/en/news/ercot-projects-texas-power-demand-could-double-by-2032-driven-by-data-centers/\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#Cryptography #VulnerabilityResearch #Waymo",
+ "tags": [
+  "Anthropic OpenAI model access",
+  "Bruce Schneier",
+  "Certbot 5 11 0",
+  "Cryptographers open letter",
+  "ERCOT data centers",
+  "Elliptic curve cryptography",
+  "Hugging Face GitHub",
+  "Martin Hellman",
+  "SpaceX Cochise County data",
+  "TRACE Act",
+  "cryptography",
+  "cybersecurity",
+  "open source AI"
+ ],
+ "view_count": 14
+}
