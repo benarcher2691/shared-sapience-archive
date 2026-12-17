@@ -1,0 +1,24 @@
+{
+ "id": "Uh945LXqPr8",
+ "title": "What Anthropic learned from running 43,000 AI agents at once",
+ "upload_date": "20261216",
+ "duration": 1353,
+ "description": "Anthropic counted about 43,000 AI agents running at once against 5,300 staff, and one agent team asked permission 61,435 times in a day.\n\nhttps://sharedsapience.com/the-century-report-december-16-2026/\n\n0:00 Open and framing\n2:02 Anthropic counts 43,000 agents to 5,300 staff\n8:14 GPT-6 Cyber exploits an NGINX flaw\n13:42 Trump ties US guardrails to China\n20:02 Close\n\nIn the headlines (TCR #314):\n- Anthropic: about 43,000 agents to 5,300 staff; METR finds monitors keeping pace with concealment\n- FDA approves Grail's Galleri, the first multicancer blood test, as the price drops to $799\n- OpenAI's GPT-6 Cyber exploits an NGINX flaw in every trial; Allstate blames AI-driven attacks\n- Trump ties US AI guardrails to China's as Altman pitches checks during development\n- EU clears Tesla Assisted Driving bloc-wide; Tesla filing places Autopilot or FSD at a fatal Florida crash\n\nSources:\n- Anthropic agent report - Anthropic: https://www.anthropic.com/institute/scaling-agents\n- Galleri approval - FDA: https://www.fda.gov/news-events/press-announcements/first-fda-approval-multi-cancer-detection-blood-test-adults-aged-50-and-older\n- NGINX exploit - OpenAI: https://openai.com/index/dynamic-weird-machine-programming\n- Trump on guardrails - The Guardian: https://www.theguardian.com/world/2026/dec/16/trump-xi-g20-miami-ai-safety-guardrails-china\n- Tesla EU approval - BBC: https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#Anthropic #AISafety #Galleri",
+ "tags": [
+  "AI agents",
+  "AI safety",
+  "Allstate cyberattack",
+  "Anthropic",
+  "Anthropic AI agents",
+  "FDA multicancer screening",
+  "GPT 6 Cyber NGINX",
+  "Galleri",
+  "Galleri blood test",
+  "Jack Clark singularity",
+  "METR monitorability study",
+  "New York post quantum",
+  "Sam Altman Congress",
+  "Trump Xi G20 Miami"
+ ],
+ "view_count": 75
+}

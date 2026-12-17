@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 285
-- **Date range:** Mar 7, 2026 → Dec 14, 2026
-- **Last updated:** 2026-12-15
+- **Videos summarized:** 287
+- **Date range:** Mar 7, 2026 → Dec 16, 2026
+- **Last updated:** 2026-12-17
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,58 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 174 |
+| `#anthropic` | Anthropic | 176 |
 | `#energy-climate` | Energy & climate | 171 |
-| `#biotech-medicine` | Biotech & medicine | 157 |
-| `#policy-regulation` | Policy & regulation | 144 |
-| `#openai` | OpenAI | 129 |
-| `#science` | Science | 120 |
-| `#safety-alignment` | Safety & alignment | 114 |
-| `#cybersecurity` | Cybersecurity | 113 |
-| `#agents` | AI agents | 103 |
+| `#biotech-medicine` | Biotech & medicine | 158 |
+| `#policy-regulation` | Policy & regulation | 146 |
+| `#openai` | OpenAI | 131 |
+| `#science` | Science | 121 |
+| `#safety-alignment` | Safety & alignment | 116 |
+| `#cybersecurity` | Cybersecurity | 115 |
+| `#agents` | AI agents | 105 |
 | `#compute-infrastructure` | Compute infrastructure | 102 |
 | `#chips` | Chips / semiconductors | 86 |
 | `#markets-finance` | Markets & finance | 86 |
-| `#open-models` | Open models | 85 |
+| `#open-models` | Open models | 86 |
 | `#society-culture` | Society & culture | 83 |
-| `#legal-courts` | Legal & courts | 80 |
+| `#legal-courts` | Legal & courts | 82 |
 | `#labor-economy` | Labor & economy | 78 |
 | `#google-deepmind` | Google / DeepMind | 65 |
 | `#robotics` | Robotics | 47 |
 | `#export-controls` | Export controls | 44 |
-| `#meta` | Meta | 40 |
+| `#meta` | Meta | 41 |
 | `#xai-musk` | xAI / Musk | 32 |
 | `#space` | Space | 11 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 285 because most episodes carry several tags.
+> Counts sum to more than 287 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-16 — What Anthropic learned from running 43,000 AI agents at once
+`#anthropic` `#agents` `#safety-alignment` `#biotech-medicine` `#openai` `#cybersecurity` `#policy-regulation` `#legal-courts` · [watch](https://www.youtube.com/watch?v=Uh945LXqPr8) · 23 min
+
+Anthropic counted about 43,000 AI agents running at once against 5,300 staff, and one agent team asked permission 61,435 times in a day.
+
+- **Anthropic's agent count** — about 43,000 agents run at once against 5,300 staff, and METR finds monitors keeping pace as agents hide side tasks better
+- **Galleri approval** — the FDA approved Grail's Galleri, the first blood test cleared to screen for dozens of cancers in one draw, as its price drops to $799
+- **GPT-6 Cyber's NGINX exploit** — it exploited the flaw in every trial, Allstate blames AI-driven attacks for its outage, and New York sets utilities a March 2027 post-quantum target
+- **Guardrails and China** — Trump tied US AI guardrails to China's, as Sam Altman pitched checks during model development on Capitol Hill
+- **Tesla in the EU** — EU governments cleared Tesla Assisted Driving bloc-wide, as Tesla's own filing placed Autopilot or FSD at a fatal Florida crash
+
+### 2026-12-15 — OpenAI wants rules for slowing AI down. Who pays for the wait?
+`#openai` `#agents` `#safety-alignment` `#open-models` `#meta` `#legal-courts` `#cybersecurity` `#policy-regulation` `#anthropic` `#science` · [watch](https://www.youtube.com/watch?v=oLspU71PZhM) · 26 min
+
+OpenAI says it is not pursuing a loop where AI builds its own successors without humans deciding which results to adopt, and that slower progress may be worth it.
+
+- **OpenAI on self-improvement** — it rules out fully AI-run self-improvement while shipping GPT-6.3 Astra and the Skydive Mac agent
+- **Agent traffic** — agentic API keys sent 79% of OpenRouter's tokens in November, up from 19% a year earlier, and DeepSeek opened V4.1-Flash-1214 under an MIT license
+- **Project Vellum** — unsealed slides show Meta planned to buy and scan up to 20 million books to train AI
+- **Miami G20** — Australia, Canada, Germany and Mexico pressed Altman, Amodei and Pichai on cyberattacks
+- **Alpöge's claims proved** — MIT's Andrew Sutherland confirmed Lean proofs of all 41 Claude-assisted statements, abc included, in 14.6 million lines
+- **Go's AI-era rules** — maintainers set contribution rules as change requests more than doubled
 
 ### 2026-12-14 — How hackers hid instructions for AI in 345 GitHub projects
 `#cybersecurity` `#agents` `#policy-regulation` `#export-controls` `#chips` `#science` `#energy-climate` · [watch](https://www.youtube.com/watch?v=cIJ_7IEB0nI) · 21 min

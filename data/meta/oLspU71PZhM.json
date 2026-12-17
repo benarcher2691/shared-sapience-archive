@@ -1,0 +1,23 @@
+{
+ "id": "oLspU71PZhM",
+ "title": "OpenAI wants rules for slowing AI down. Who pays for the wait?",
+ "upload_date": "20261215",
+ "duration": 1540,
+ "description": "OpenAI says it is not pursuing a loop where AI builds its own successors without humans assessing the research and deciding which results to adopt or scale, and that people should be willing to accept slower progress if it preserves humanity's ability to understand and shape the world.\n\nhttps://sharedsapience.com/the-century-report-december-15-2026/\n\n0:00 Open and framing\n1:56 OpenAI says it is not pursuing fully AI-run self-improvement\n10:52 Agentic API keys send 79% of OpenRouter's tokens\n16:38 Meta's Project Vellum plans 20 million books\n21:59 Close\n\nIn the headlines (TCR #313):\n- OpenAI says it is not pursuing fully AI-run self-improvement, ships GPT-6.3 Astra and the Skydive Mac agent\n- OpenRouter: agentic API keys sent 79% of tokens in November; DeepSeek opens V4.1-Flash-1214 under MIT\n- Meta's Project Vellum planned to buy and scan up to 20 million books, unsealed slides show\n- Australia, Canada, Germany and Mexico press Altman, Amodei and Pichai on cyberattacks at the Miami G20\n- MIT's Andrew Sutherland confirms all 41 Claude-assisted statements proved in 14.6 million lines of Lean\n- Go's maintainers set AI-era rules as change requests double and casual ones land half as often\n\nSources:\n- Self-improvement position - OpenAI: https://openai.com/index/preserving-human-understanding\n- Agent token study - OpenRouter: https://openrouter.ai/state-of-ai/2026\n- Project Vellum - 404 Media: https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/\n- Miami G20 meeting - The Guardian: https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks\n- Lean proof check - MIT: https://math.mit.edu/~drew/alpoge-anon-claude/index.html\n- Contribution policy - The Go Blog: https://go.dev/blog/llm-era\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#AIAgents #OpenAI #DeepSeek",
+ "tags": [
+  "AI agents",
+  "AI safety",
+  "Bartz v Anthropic",
+  "DeepSeek",
+  "DeepSeek V4 1 Flash",
+  "GPT 6 3 Astra",
+  "Meta Project Vellum",
+  "Miami G20 AI talks",
+  "OpenAI Skydive",
+  "OpenAI recursive self",
+  "OpenRouter State of AI",
+  "Perplexity 35 billion",
+  "abc conjecture Lean proof"
+ ],
+ "view_count": 236
+}
