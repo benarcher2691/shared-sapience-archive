@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 287
-- **Date range:** Mar 7, 2026 → Dec 16, 2026
-- **Last updated:** 2026-12-17
+- **Videos summarized:** 289
+- **Date range:** Mar 7, 2026 → Dec 18, 2026
+- **Last updated:** 2026-12-18
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,58 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 176 |
-| `#energy-climate` | Energy & climate | 171 |
-| `#biotech-medicine` | Biotech & medicine | 158 |
-| `#policy-regulation` | Policy & regulation | 146 |
-| `#openai` | OpenAI | 131 |
-| `#science` | Science | 121 |
-| `#safety-alignment` | Safety & alignment | 116 |
-| `#cybersecurity` | Cybersecurity | 115 |
-| `#agents` | AI agents | 105 |
+| `#anthropic` | Anthropic | 178 |
+| `#energy-climate` | Energy & climate | 172 |
+| `#biotech-medicine` | Biotech & medicine | 159 |
+| `#policy-regulation` | Policy & regulation | 148 |
+| `#openai` | OpenAI | 132 |
+| `#science` | Science | 123 |
+| `#safety-alignment` | Safety & alignment | 118 |
+| `#cybersecurity` | Cybersecurity | 116 |
+| `#agents` | AI agents | 106 |
 | `#compute-infrastructure` | Compute infrastructure | 102 |
-| `#chips` | Chips / semiconductors | 86 |
-| `#markets-finance` | Markets & finance | 86 |
-| `#open-models` | Open models | 86 |
+| `#markets-finance` | Markets & finance | 88 |
+| `#chips` | Chips / semiconductors | 87 |
+| `#open-models` | Open models | 87 |
+| `#legal-courts` | Legal & courts | 83 |
 | `#society-culture` | Society & culture | 83 |
-| `#legal-courts` | Legal & courts | 82 |
 | `#labor-economy` | Labor & economy | 78 |
-| `#google-deepmind` | Google / DeepMind | 65 |
+| `#google-deepmind` | Google / DeepMind | 66 |
 | `#robotics` | Robotics | 47 |
-| `#export-controls` | Export controls | 44 |
-| `#meta` | Meta | 41 |
+| `#export-controls` | Export controls | 45 |
+| `#meta` | Meta | 42 |
 | `#xai-musk` | xAI / Musk | 32 |
 | `#space` | Space | 11 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 287 because most episodes carry several tags.
+> Counts sum to more than 289 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-18 — The US wants AI chips to shut down in China. What would that actually stop?
+`#chips` `#export-controls` `#policy-regulation` `#anthropic` `#science` `#biotech-medicine` `#agents` `#markets-finance` `#safety-alignment` `#open-models` · [watch](https://www.youtube.com/watch?v=QJuJxokQ6UM) · 23 min
+
+Commerce Secretary Howard Lutnick plans a rule that would make export-controlled chips shut down once they reach China.
+
+- **Chip shutdown rule** — Lutnick expects the rule within a month, and senators called four Nvidia directors to testify
+- **Claude's biology conjectures** — Anthropic opened hundreds of them to outside labs, with up to $100 million to test them
+- **AI agents in banking** — HSBC keeps third-party agents out of 41 million customers' accounts, while JPMorgan gives each wealth adviser 25+ agents
+- **Barriers to outside testing** — Transluce found them in 12 consumer AI apps, and Hugging Face mapped 72 evaluators
+- **Mistral 5** — Mistral released Nano, sized for one GPU, and Flash, with €229 million in French state-backed debt
+
+### 2026-12-17 — Four states sue nine AI labs, seeking independent tests and a pause on high-risk AI
+`#legal-courts` `#policy-regulation` `#safety-alignment` `#openai` `#anthropic` `#meta` `#google-deepmind` `#cybersecurity` `#markets-finance` `#energy-climate` `#science` · [watch](https://www.youtube.com/watch?v=eug-R0WjaBs) · 24 min
+
+Four states asked a federal court to put independent monitors inside nine AI labs, from OpenAI to DeepSeek, before high-risk models ship.
+
+- **States sue AI labs** — Kentucky, New Hampshire, New Mexico and Rhode Island seek independent oversight of OpenAI, Anthropic, Meta, DeepSeek and five others
+- **Gemini Titanium** — testers using Google's cyber model found 100+ zero-days in 48 hours, as Missouri declared a cyber emergency
+- **Switching AI off** — Google pays $1 billion in an FTC settlement and will let schools run Search without AI, and Adobe adds an off switch
+- **AI debt** — lenders weigh $17 billion in chip debt for Anthropic as some banks resist more OpenAI credit
+- **Data-center power** — Louisiana approved seven more gas plants for Meta, and Fervo geothermal was offered a $4.8 billion conditional federal loan
+- **Near-freezing superconductor** — three labs report superconductivity starting near water's freezing point in a lanthanum-scandium hydride under extreme pressure
 
 ### 2026-12-16 — What Anthropic learned from running 43,000 AI agents at once
 `#anthropic` `#agents` `#safety-alignment` `#biotech-medicine` `#openai` `#cybersecurity` `#policy-regulation` `#legal-courts` · [watch](https://www.youtube.com/watch?v=Uh945LXqPr8) · 23 min
@@ -64,7 +87,7 @@ Anthropic counted about 43,000 AI agents running at once against 5,300 staff, an
 OpenAI says it is not pursuing a loop where AI builds its own successors without humans deciding which results to adopt, and that slower progress may be worth it.
 
 - **OpenAI on self-improvement** — it rules out fully AI-run self-improvement while shipping GPT-6.3 Astra and the Skydive Mac agent
-- **Agent traffic** — agentic API keys sent 79% of OpenRouter's tokens in November, up from 19% a year earlier, and DeepSeek opened V4.1-Flash-1214 under an MIT license
+- **Agent traffic** — agentic API keys sent 79% of OpenRouter's tokens in November, up from 19% last December, and DeepSeek opened V4.1-Flash-1214 under an MIT license
 - **Project Vellum** — unsealed slides show Meta planned to buy and scan up to 20 million books to train AI
 - **Miami G20** — Australia, Canada, Germany and Mexico pressed Altman, Amodei and Pichai on cyberattacks
 - **Alpöge's claims proved** — MIT's Andrew Sutherland confirmed Lean proofs of all 41 Claude-assisted statements, abc included, in 14.6 million lines
