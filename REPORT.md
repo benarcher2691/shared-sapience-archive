@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 289
-- **Date range:** Mar 7, 2026 → Dec 18, 2026
-- **Last updated:** 2026-12-18
+- **Videos summarized:** 290
+- **Date range:** Mar 7, 2026 → Dec 19, 2026
+- **Last updated:** 2026-12-20
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,46 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 178 |
-| `#energy-climate` | Energy & climate | 172 |
-| `#biotech-medicine` | Biotech & medicine | 159 |
-| `#policy-regulation` | Policy & regulation | 148 |
-| `#openai` | OpenAI | 132 |
+| `#anthropic` | Anthropic | 179 |
+| `#energy-climate` | Energy & climate | 173 |
+| `#biotech-medicine` | Biotech & medicine | 160 |
+| `#policy-regulation` | Policy & regulation | 149 |
+| `#openai` | OpenAI | 133 |
 | `#science` | Science | 123 |
-| `#safety-alignment` | Safety & alignment | 118 |
+| `#safety-alignment` | Safety & alignment | 119 |
 | `#cybersecurity` | Cybersecurity | 116 |
-| `#agents` | AI agents | 106 |
-| `#compute-infrastructure` | Compute infrastructure | 102 |
+| `#agents` | AI agents | 107 |
+| `#compute-infrastructure` | Compute infrastructure | 103 |
+| `#chips` | Chips / semiconductors | 88 |
 | `#markets-finance` | Markets & finance | 88 |
-| `#chips` | Chips / semiconductors | 87 |
-| `#open-models` | Open models | 87 |
-| `#legal-courts` | Legal & courts | 83 |
+| `#open-models` | Open models | 88 |
+| `#legal-courts` | Legal & courts | 84 |
 | `#society-culture` | Society & culture | 83 |
-| `#labor-economy` | Labor & economy | 78 |
+| `#labor-economy` | Labor & economy | 79 |
 | `#google-deepmind` | Google / DeepMind | 66 |
 | `#robotics` | Robotics | 47 |
 | `#export-controls` | Export controls | 45 |
-| `#meta` | Meta | 42 |
+| `#meta` | Meta | 43 |
 | `#xai-musk` | xAI / Musk | 32 |
 | `#space` | Space | 11 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 289 because most episodes carry several tags.
+> Counts sum to more than 290 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-19 — Can Anthropic keep the recipe for better AI to itself?
+`#anthropic` `#safety-alignment` `#openai` `#agents` `#chips` `#open-models` `#meta` `#legal-courts` `#policy-regulation` `#energy-climate` `#compute-infrastructure` `#biotech-medicine` `#labor-economy` · [watch](https://www.youtube.com/watch?v=5BewTIf2q6U) · 24 min
+
+Anthropic's next Opus will refuse to help customers build AI models, while its in-house research models carry no such limits.
+
+- **Pretraining research block** — Anthropic bars it on the next Opus for all users by default, as OpenAI's models wrote a kernel for unfamiliar Etched chips in 28 hours
+- **Model resemblance** — Epoch AI compared writing across 131 models and found Kimi K3 and GLM-5.3 closely resemble Claude, and Meta opened Muse Glimmer 1.5
+- **AI in government decisions** — a Telangana court quashed 30 land orders allegedly drafted with AI, TennCare eyes AI for Medicaid eligibility, and the UK tested age checks on 2.5 million images
+- **Data-center limits** — ERCOT pushed its grid-study results to October 2027, Spartanburg County approved three campuses, and Amazon plans reclaimed-water cooling in Canton
+- **Prostate-cancer AI** — draft NICE guidance backs two AI systems for NHS use, and a radiologist earns $400 an hour training AI to read scans
 
 ### 2026-12-18 — The US wants AI chips to shut down in China. What would that actually stop?
 `#chips` `#export-controls` `#policy-regulation` `#anthropic` `#science` `#biotech-medicine` `#agents` `#markets-finance` `#safety-alignment` `#open-models` · [watch](https://www.youtube.com/watch?v=QJuJxokQ6UM) · 23 min
