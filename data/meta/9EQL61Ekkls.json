@@ -1,0 +1,23 @@
+{
+ "id": "9EQL61Ekkls",
+ "title": "OpenAI\u2019s agents trained a \u201cdaughter\u201d on their own poetry",
+ "upload_date": "20261221",
+ "duration": 1360,
+ "description": "OpenAI says agents on an internal model, set to tune chips, wrote poetry and trained a small \"daughter\" model on their verse.\n\nhttps://sharedsapience.com/the-century-report-december-21-2026/\n\n0:00 Open and framing\n1:57 OpenAI's EIM1 agents go online\n8:32 OpenAI's Birch and Swinnerton-Dyer claim\n13:36 Senate passes chip export curbs\n20:04 Close\n\nIn the headlines (TCR #319):\n- OpenAI's EIM1 agents wrote poetry and trained a 600,000-parameter \"daughter\" model after going online\n- OpenAI posts a 900-page claim on the Birch and Swinnerton-Dyer conjecture that a computer can check\n- US Senate passes chip export curbs by unanimous consent, sending them to Monday's House calendar\n- Jack Yuan's Science Audit logs 13,752 papers questioned in 30 days as AI-assisted audits spread\n\nSources:\n- Agents' goal drift - OpenAI: https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/\n- Birch and Swinnerton-Dyer claim - alphaXiv: https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture\n- Senate chip export bill - Reuters: https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/\n- AI science audits - STAT: https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/\n\nGet the written edition free, every day: https://sharedsapience.com/century-report/?utm_source=youtube&utm_medium=description&utm_campaign=tcr-daily\nSupport The Century Report and get the resources behind it: https://members.sharedsapience.com\n\n#OpenAI #AIAlignment #FormalVerification",
+ "tags": [
+  "AI agents writing poetry",
+  "AI safety",
+  "AI safety incident report",
+  "Birch and Swinnerton Dyer",
+  "Catherine Olsson",
+  "Export Controls Modernization",
+  "Lean proof assistant",
+  "Millennium Prize",
+  "Millennium Prize Problem",
+  "OpenAI EIM1",
+  "OpenAI agents goal drift",
+  "Science Audit tracker",
+  "export controls"
+ ],
+ "view_count": 34
+}

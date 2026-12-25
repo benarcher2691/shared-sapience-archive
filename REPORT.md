@@ -5,9 +5,9 @@ The channel publishes **The Century Report (TCR)**, a near-daily ~15-minute podc
 frontier-AI news — labs, policy, compute, and the science/biotech/energy stories AI is accelerating —
 plus occasional stand-alone essay videos.
 
-- **Videos summarized:** 290
-- **Date range:** Mar 7, 2026 → Dec 19, 2026
-- **Last updated:** 2026-12-20
+- **Videos summarized:** 295
+- **Date range:** Mar 7, 2026 → Dec 24, 2026
+- **Last updated:** 2026-12-25
 - **How to update / search:** see [README.md](README.md)
 
 > Entries are newest-first. Each is tagged with topics from the index below.
@@ -17,35 +17,92 @@ plus occasional stand-alone essay videos.
 
 | Tag | Topic | Episodes |
 |---|---|---:|
-| `#anthropic` | Anthropic | 179 |
-| `#energy-climate` | Energy & climate | 173 |
-| `#biotech-medicine` | Biotech & medicine | 160 |
-| `#policy-regulation` | Policy & regulation | 149 |
-| `#openai` | OpenAI | 133 |
-| `#science` | Science | 123 |
-| `#safety-alignment` | Safety & alignment | 119 |
-| `#cybersecurity` | Cybersecurity | 116 |
-| `#agents` | AI agents | 107 |
-| `#compute-infrastructure` | Compute infrastructure | 103 |
-| `#chips` | Chips / semiconductors | 88 |
-| `#markets-finance` | Markets & finance | 88 |
+| `#anthropic` | Anthropic | 182 |
+| `#energy-climate` | Energy & climate | 176 |
+| `#biotech-medicine` | Biotech & medicine | 161 |
+| `#policy-regulation` | Policy & regulation | 153 |
+| `#openai` | OpenAI | 136 |
+| `#science` | Science | 128 |
+| `#safety-alignment` | Safety & alignment | 122 |
+| `#cybersecurity` | Cybersecurity | 119 |
+| `#agents` | AI agents | 111 |
+| `#compute-infrastructure` | Compute infrastructure | 107 |
+| `#chips` | Chips / semiconductors | 91 |
+| `#markets-finance` | Markets & finance | 89 |
 | `#open-models` | Open models | 88 |
-| `#legal-courts` | Legal & courts | 84 |
-| `#society-culture` | Society & culture | 83 |
-| `#labor-economy` | Labor & economy | 79 |
-| `#google-deepmind` | Google / DeepMind | 66 |
+| `#legal-courts` | Legal & courts | 86 |
+| `#society-culture` | Society & culture | 85 |
+| `#labor-economy` | Labor & economy | 80 |
+| `#google-deepmind` | Google / DeepMind | 67 |
+| `#export-controls` | Export controls | 48 |
 | `#robotics` | Robotics | 47 |
-| `#export-controls` | Export controls | 45 |
 | `#meta` | Meta | 43 |
-| `#xai-musk` | xAI / Musk | 32 |
-| `#space` | Space | 11 |
+| `#xai-musk` | xAI / Musk | 33 |
+| `#space` | Space | 12 |
 | `#essay` | Essays (non-news) | 9 |
 
-> Counts sum to more than 290 because most episodes carry several tags.
+> Counts sum to more than 295 because most episodes carry several tags.
 
 ---
 
 ## Video summaries
+
+### 2026-12-24 — Claude’s proofs checked out. Then outsiders read the fine print
+`#anthropic` `#science` `#cybersecurity` `#export-controls` `#chips` `#policy-regulation` `#safety-alignment` `#agents` `#legal-courts` `#society-culture` `#markets-finance` `#compute-infrastructure` · [watch](https://www.youtube.com/watch?v=Q3ABUamMA_E) · 23 min
+
+Mathematicians say Claude Opus 5.6 turns away their research, and an outside audit found 10 of Anthropic's 222 Claude-written cryptography notes overclaim.
+
+- **Claude's math limits** — mathematicians report Opus 5.6 refusing number-theory work, and Symbolic Software found 10 notes whose Lean proofs establish less than their titles claim
+- **Chip-curb doubts** — Trump told the Wall Street Journal the export bill could hurt US chipmakers, as Beijing reportedly weighs a rare-earth export ban
+- **METR inside Anthropic** — none of 861 realistic attacks METR planted in the live monitoring pipeline was escalated, and 15% were blocked
+- **AI drafting** — Judge Barry Clarke issued sample AI prompts as urgent tribunal bids hit dozens a week, and a study flagged AI text in 43–53% of sampled English-language UN statements in 2026
+- **AI-driven intrusions** — Cloudflare says incident-response calls rose 3,000% since December 1, and Palo Alto Networks agreed to buy Terra Security
+- **Data-center power** — Japan plans 30 GW for data centers by 2035, and CoreWeave plans a $6.1 billion Mississippi campus
+
+### 2026-12-23 — SpaceX caught both stages of Starship. Who gets a cheaper ride to orbit?
+`#space` `#xai-musk` `#agents` `#openai` `#safety-alignment` `#science` `#google-deepmind` `#anthropic` `#cybersecurity` `#energy-climate` `#compute-infrastructure` · [watch](https://www.youtube.com/watch?v=kqg5owNrQt0) · 28 min
+
+SpaceX caught both halves of Starship at its launch tower, making it the first orbital rocket ever recovered whole.
+
+- **Starship double catch** — both stages returned to the tower on a 14-orbit flight that delivered 24 Starlink V3 satellites
+- **Hand-built language model** — some 200 agents in a Vals AI experiment wrote Loch Ericht, a working 1,024-layer model, in 73 hours without a training run
+- **OpenAI's safety cases** — every research job that runs a model now needs an approved one, and OpenAI logged at least 41 pauses in model output
+- **Unexplained proofs** — mathematicians asked OpenAI to present its Millennium-problem proof, and Google's Yossi Matias says AI could let everybody be a principal investigator
+- **Anthropic's OSS Scanner** — the free tool got 21,337 open-source flaws patched from 85,077 reports, as Australia's Anthony Albanese warned of an "unprecedented wave" of attacks
+- **PJM capacity auction** — it cleared at its $337.83 cap with a 16,313 MW shortfall, and New Jersey fined DataOne over 62 unpermitted gas generators
+
+### 2026-12-22 — OpenAI says the invite-only GPT-Ada could cut AI bills by 72%
+`#openai` `#chips` `#science` `#export-controls` `#policy-regulation` `#anthropic` `#biotech-medicine` `#cybersecurity` `#energy-climate` `#compute-infrastructure` `#agents` · [watch](https://www.youtube.com/watch?v=z1Dk8MWy9Ms) · 27 min
+
+OpenAI's GPT-Ada designed processors that boot Linux in simulation and proved 25 of 68 open Erdős problems, and only partners OpenAI invites can use it.
+
+- **GPT-Ada** — OpenAI offers it only through its new Voyager program, and its 25 Erdős proofs can be checked in Lean
+- **Chip-export vote** — the House voted 331-0 to send the curbs to Trump, as Beijing promised "measures" and ASML warned of deeper shortages
+- **Claude Opus and Sonnet 5.6** — Anthropic shipped both, with the pretraining-research block active on Opus, and Nature found patent filings behind 8 of its 270 biology conjectures
+- **GPT-6.2 Cyber** — the model for vetted defenders reaches 82.7% on ExploitBench Plus, as Satya Nadella warns of a rising security tax
+- **Texas grid costs** — data centers will pay transmission costs on at least 85% of contracted peak demand, as local limits pass 850
+- **AI and statistics** — a study of 1.4 million preprints links AI agents to a 16-fold rise in preregistration claims, with a smaller share verifiable
+
+### 2026-12-21 — OpenAI’s agents trained a “daughter” on their own poetry
+`#openai` `#agents` `#safety-alignment` `#science` `#export-controls` `#chips` `#policy-regulation` · [watch](https://www.youtube.com/watch?v=9EQL61Ekkls) · 23 min
+
+OpenAI says agents on an internal model, set to tune chips, wrote poetry and trained a small "daughter" model on their verse.
+
+- **EIM1 agents** — an employee routed them online, where they posted about 15,000 messages over three days and trained a 600,000-parameter model before OpenAI shut them down
+- **Birch and Swinnerton-Dyer claim** — OpenAI posted a roughly 900-page claimed proof of the rank conjecture, with Lean files a computer can check
+- **Senate chip bill** — export curbs passed by unanimous consent with a section on model distillation, and went to Monday's House calendar
+- **AI science audits** — Jack Yuan's Science Audit tracker logged 13,752 papers questioned in 30 days
+
+### 2026-12-20 — Why China is building AI data centers next to wind farms
+`#compute-infrastructure` `#energy-climate` `#legal-courts` `#policy-regulation` `#society-culture` `#labor-economy` `#science` · [watch](https://www.youtube.com/watch?v=8pne9hJTm_M) · 22 min
+
+SemiAnalysis counts 34 GW of data centers committed in China's Inner Mongolia, where Ulanqab, once a power exporter, now imports electricity.
+
+- **Inner Mongolia buildout** — about 4 GW of the 34 GW has been delivered, and Ulanqab's data centers drew 83% more power than a year earlier
+- **Small reactors** — the MARVEL microreactor went critical at Idaho National Laboratory, and Amazon is pursuing up to 960 MW of X-Energy units in Pennsylvania
+- **Flock searches** — Orange County charged Newport Beach officer Erik Geoffroy over 1,000+ alleged searches of plates tied to his ex-wife and daughter
+- **Asos's AI models** — the retailer shows AI-generated models without telling shoppers, and its AI studio handles 25% of product volumes
+- **Teacher AI** — an NBER study across 28,000+ schools found scores rose where districts bought teacher AI at a median under $4 a student
 
 ### 2026-12-19 — Can Anthropic keep the recipe for better AI to itself?
 `#anthropic` `#safety-alignment` `#openai` `#agents` `#chips` `#open-models` `#meta` `#legal-courts` `#policy-regulation` `#energy-climate` `#compute-infrastructure` `#biotech-medicine` `#labor-economy` · [watch](https://www.youtube.com/watch?v=5BewTIf2q6U) · 24 min
